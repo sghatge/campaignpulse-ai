@@ -1,6 +1,6 @@
 # CampaignPulse AI — Adobe Campaign Edition
 
-<img src="assets/portfolio/repo-card.svg" width="520" alt="campaignpulse-ai bespoke project visual">
+<img src="assets/linkedin/11-campaignpulse-ai.svg" width="720" alt="campaignpulse-ai bespoke project visual — OPSFORGE LinkedIn showcase">
 
 **An independent campaign intelligence mini-tool by Sangram Ghatge.**
 
