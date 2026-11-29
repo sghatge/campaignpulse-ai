@@ -13,6 +13,9 @@ from campaignpulse.reasoning import explain_with_optional_gemini
 st.set_page_config(page_title="CampaignPulse AI", page_icon="◈", layout="wide")
 
 # ModletHub-inspired: editorial, practical, creator-attributed and workflow-first.
+# OPSFORGE_CHAPTER_ART: chapter visual shared with GitHub README and LinkedIn asset
+st.image("https://raw.githubusercontent.com/sghatge/campaignpulse-ai/main/assets/linkedin/11-campaignpulse-ai.svg", use_container_width=True, caption="OPSFORGE chapter visual · independent portfolio prototype")
+
 st.markdown("""
 <style>
 :root{--mh-ink:#1D1D1F;--mh-accent:#C93E05;--mh-accent-hover:#A93205;--mh-paper:#FFFFFF;--mh-soft:#F7F7F7;--mh-border:#E5E5E5;--mh-muted:#686868}
